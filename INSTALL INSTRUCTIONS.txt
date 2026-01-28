@@ -1,0 +1,33 @@
+Godmode, Config Enforced & Staff Perms with Command - X1Studios (SheriffX1)
+
+This is a Drag and Drop Script
+
+1) Drag and drop file 'X1S-GodMode' into resources.
+2) 'ensure X1S-PermaGod' in server.cfg
+3) Restart your server.
+4) Enjoy.
+
+Force Godmode On = "/godmode" command wont work
+Force Godmode Off = "/godmode" command will work
+
+
+How to add Staff Ace Perms
+
+Add this line of code to your server.cfg
+
+exec resources/X1S-GodMode/permissions.cfg
+
+or
+
+exec resources/[scripts]/X1S-GodMode/permissions.cfg
+
+
+
+You can always add this line of code in your server.cfg instead
+
+add_ace group.staff permagodmode.use allow
+add_principal identifier.license:REPLACE_ME_WITH_ID group.staff
+
+
+------------------------------------------------------------------------------
+I may do an updated for Discord Ace Perms with roles in the future.
